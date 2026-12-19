@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CORETHEME</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<aside class="rail" aria-label="Site">
+  <a class="brand" href="#home"><span class="mark" aria-hidden="true"></span>CORETHEME</a>
+  <nav aria-label="Sections">
+    <ol>
+      <li><a href="#home" data-s="home">Home</a></li>
+      <li><a href="#projects" data-s="projects">Projects</a></li>
+      <li><a href="#toolchain" data-s="toolchain">Toolchain</a></li>
+      <li><a href="#experience" data-s="experience">Experience</a></li>
+      <li><a href="#highlights" data-s="highlights">Highlights</a></li>
+      <li><a href="#contact" data-s="contact">Contact</a></li>
+    </ol>
+  </nav>
+  <div class="status"><i class="dot"></i>Open to roles in 2027</div>
+</aside>
+
+<main>
+  <!-- HOME -->
+  <section id="home" class="sec light hero" data-section>
+    <div class="bgart" aria-hidden="true"><canvas data-scene="jet" data-opts='{"sc":1.55,"rot":-0.5,"x":0.55,"y":0.1,"ink":1,"d":150}'></canvas></div>
+    <div class="wrap">
+      <p class="eyebrow"><i class="dot"></i> Scroll down to see</p>
+      <h1 class="name">CORE
+                        theme </h1>
+      <div class="hero-body">
+        <div class="hero-left">
+          <p class="lede">Maneet Rathod. Just doing my own thing</p>
+          <div>
+            <div class="index-label"><span></span><span></span></div>
+            <ul class="list" id="list">
+              <li data-t="0">Projects<span>-</span></li>
+              <li data-t="1">Skills <span>-</span></li>
+              <li data-t="2">More to know <span>-</span></li>
+              <li data-t="3">Photos <span>-</span></li>
+            </ul>
+          </div>
+          <div class="cta">
+            <a class="btn solid" href="#projects">See projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="sec projects" data-section>
+    <div class="bgart" aria-hidden="true"><canvas data-scene="turbine" data-opts='{"sc":1.8,"rot":0.3,"x":0.7,"y":0.2,"d":150}'></canvas></div>
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Projects</p>
+          <h2>Built, tested, <span class="serif">and broken.</span></h2>
+        </div>
+        <p>Projects from home.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="body"><span class="kicker">Aerodynamics · 2025</span><h3>Fixed-wing UAV airframe</h3>
+            <p>New wing and winglets in SolidWorks, checked in ANSYS Fluent and flown twice.</p>
+            <div class="chips"><span>−18% drag</span><span>4.2 kg MTOW</span></div></div>
+        </article>
+        <article class="card big">
+          <span class="kicker">Result of the UAV redesign</span>
+          <b>−18%</b>
+          <p>Cruise drag against the baseline airframe, at the same lift, from 40 simulated cases.</p>
+        </article>
+        <article class="card">
+          <div class="body"><span class="kicker">Propulsion · 2025</span><h3>Micro turbojet test stand</h3>
+            <p>Thrust stand with a load cell and thermocouples, logging at 200 Hz.</p>
+            <div class="chips"><span>62 N peak</span><span>200 Hz DAQ</span></div></div>
+        </article>
+        <article class="card">
+          <div class="body"><span class="kicker">Machine design · 2024</span><h3>Planetary gearbox</h3>
+            <p>Two-stage reducer for a rover arm, with FEA on the carrier.</p>
+            <div class="chips"><span>42:1</span><span>FoS 2.1</span></div></div>
+        </article>
+        <article class="card">
+          <div class="body"><span class="kicker">CFD · 2024</span><h3>Airfoil sweep study</h3>
+            <p>120 automated runs in Python for NACA 4-digit sections, with polar curves.</p>
+            <div class="chips"><span>Cl/Cd 78 peak</span><span>120 runs</span></div></div>
+        </article>
+        <article class="card spec">
+          <span class="kicker">Embedded · 2023</span><h3>Flight controller board</h3>
+          <p>Custom STM32 board for a sounding rocket payload.</p>
+          <dl>
+            <div><dt>MCU</dt><dd>STM32F4</dd></div>
+            <div><dt>Firmware</dt><dd>C, FreeRTOS</dd></div>
+            <div><dt>Bus</dt><dd>CAN, SPI, I²C</dd></div>
+            <div><dt>Loop rate</dt><dd>400 Hz</dd></div>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLCHAIN -->
+  <section id="toolchain" class="sec light tools" data-section>
+    <div class="bgart" aria-hidden="true"><canvas data-scene="gear" data-opts='{"sc":1.7,"x":-0.6,"y":0.3,"ink":1,"d":150}'></canvas></div>
+    <div class="wrap">
+      <div class="tools-left">
+        <div>
+          <p class="eyebrow">Toolchain</p>
+          <h2 class="statement">The tools I reach for <span class="serif">first.</span></h2>
+        </div>
+      </div>
+      <div class="groups">
+        <div class="group"><h3>Design and analysis</h3>
+          <div class="row"><span>SolidWorks</span><div class="bar"><i style="--v:.92"></i></div><span class="lvl">Basics</span></div>
+          <div class="row"><span>ANSYS Fluent and Mechanical</span><div class="bar"><i style="--v:.78"></i></div><span class="lvl">Basic</span></div>
+          <div class="row"><span>CATIA V5</span><div class="bar"><i style="--v:.55"></i></div><span class="lvl">Basic</span></div>
+        </div>
+        <div class="group"><h3>Code</h3>
+          <div class="row"><span>Python</span><div class="bar"><i style="--v:.88"></i></div><span class="lvl">Confident</span></div>
+          <div class="row"><span>MATLAB and Simulink</span><div class="bar"><i style="--v:.8"></i></div><span class="lvl">New</span></div>
+          <div class="row"><span>Embedded C</span><div class="bar"><i style="--v:.7"></i></div><span class="lvl">New</span></div>
+        </div>
+        <div class="group"><h3>Build and test</h3>
+          <div class="row"><span>Instrumentation and DAQ</span><div class="bar"><i style="--v:.75"></i></div><span class="lvl">Confident</span></div>
+          <div class="row"><span>Machining and 3D printing</span><div class="bar"><i style="--v:.7"></i></div><span class="lvl">Working</span></div>
+          <div class="row"><span>GD&amp;T drawings</span><div class="bar"><i style="--v:.6"></i></div><span class="lvl">Confident</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="sec exp" data-section>
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Experience and education</p>
+        <h2 class="quote">Hands on the hardware, <span class="serif">eyes on the numbers.</span></h2>
+        <dl class="facts">
+          <div><dt>Education level</dt><dd>11th</dd></div>
+          <div><dt>GPA</dt><dd>8.3 / 10</dd></div>
+          <div><dt>Flight tests</dt><dd>14</dd></div>
+        </dl>
+      </div>
+      <ol class="tl">
+        <li><span class="when">May to Aug 2025</span><div><h3>CAD and drawings </h3><span class="org">At home and youtube</span><p></p></div></li>
+        <li><span class="when">2026 to 2028</span><div><h3>Knowledge Level</h3><span class="org"></span><p>JEE Advanced and Mains</p></div></li>
+        <li><span class="when">Jun to Jul 2024</span><div><h3>CAD and drawings</h3><span class="org">Auto CAD</span><p>.</p></div></li>
+        <li><span class="when">2022 to 2026</span><div><h3>PROJECT: variable wings</h3><span class="org">Still working and learning</span><p>.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section id="highlights" class="sec light highlights" data-section>
+    <div class="bgart" aria-hidden="true"><canvas data-scene="jet" data-opts='{"sc":1.9,"rot":0.7,"x":0.3,"y":0.2,"ink":1,"d":150}'></canvas></div>
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Highlights</p>
+          <h2>Small things, <span class="serif">worth a card.</span></h2>
+        </div>
+        <p>An award, a paper, a demo day and the flight log. Placeholders for your own.</p>
+      </div>
+      <div class="minis">
+        <article class="mini poster">
+          <div class="top"><span class="kicker">Aero Design Challenge · National</span><span class="seal">Best<br>design<small>2025</small></span></div>
+          <div class="pbody"><h3>Best design</h3><p>Fixed-wing UAV, judged on drag, weight and build quality.</p></div>
+        </article>
+        <article class="mini mag">
+          <div class="mast">AEROJOURNAL</div>
+          <div class="meta"><span> 27</span><span> papers</span><span>Autumn </span></div>
+          <div class="cover"><span class="pill"> </span><h3>Winglets at low  </h3></div>
+        </article>
+        <article class="mini ticket">
+          <div>
+            <span class="kicker">project ·  </span>
+            <div class="date">...:::.::.</div>
+          </div>
+          <dl>
+            <div><dt>:. .:.::</dt><dd></dd></div>
+            <div><dt>::.:. :</dt><dd></dd></div>
+            <div><dt>.. :::.</dt><dd></dd></div>
+          </dl>
+          <a class="tk" href="#contact"><span>::.::.::.:::  </span><i></i><span>::</span></a>
+        </article>
+        <article class="mini scope">
+          <div class="rings" aria-hidden="true"></div>
+          <div class="porthole" aria-hidden="true"></div>
+          <span class="bs"><i class="mark" aria-hidden="true"></i>Flight log</span>
+          <h3>The test log</h3>
+          <p>14 test flights · 2 launches · 0 lost</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="sec contact" data-section>
+    <div class="wrap">
+      <div class="contact-grid">
+        <div>
+          <p class="eyebrow"><i class="dot"></i> roles for 2027</p>
+          <h2>Let us build something <span class="serif">that flies.</span></h2>
+          <button class="mail" id="mail" type="button" aria-label="Copy email address">
+            <span id="addr">coretheme.m@gmail.com</span><span class="cp" id="cp">Copy</span>
+          </button>
+          <ul class="socials">
+            <li><b>GitHub</b>coretheme</li>
+            <li><b>Discord</b>coretheme</li>
+          </ul>
+          <div class="biz">
+            <div class="bc l"><b>Maneet Rathod</b><span>Engineering portfolio</span><em>Maneet Rathod</em></div>
+            <div class="bc d"><b>C O R E Theme</b><div><strong>get in touch...</strong><span>coretheme.m@gmail.com</span></div></div>
+          </div>
+        </div>
+      </div>
+      <figure class="dz side-photo"><canvas data-scene="jet" data-opts='{"sc":1.5,"rot":-0.4,"x":0.1,"y":0.1}' aria-hidden="true"></canvas></figure>
+      <div class="foot"><span>© 2026 CORETHEME</span><span>too the , for the , aircraft .</span></div>
+    </div>
+  </section>
+</main>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+  /* ---------- rail: active section + progress ---------- */
+  var links=$$('.rail li a'), secs=$$('[data-section]');
+  function setActive(id){
+    links.forEach(function(a){a.setAttribute('aria-current',a.getAttribute('data-s')===id?'true':'false')});
+    var sec=document.getElementById(id), light=!!(sec&&sec.classList.contains('light')), r=document.querySelector('.rail');
+    if(r)r.classList.toggle('on-light',light);
+    document.documentElement.setAttribute('data-tone',light?'light':'dark');
+  }
+  setActive('home');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setActive(e.target.id)})},{threshold:.5});
+    secs.forEach(function(s){io.observe(s)});
+  }
+  var rail=$('.rail');
+  function prog(){var max=document.documentElement.scrollHeight-innerHeight;rail.style.setProperty('--p',max>0?Math.min(1,Math.max(0,scrollY/max)).toFixed(4):0)}
+  addEventListener('scroll',prog,{passive:true});addEventListener('resize',prog);prog();
+
+  /* ---------- home: list <-> tiles ---------- */
+  var mosaic=$('#mosaic'), tiles=$$('#mosaic .dz'), items=$$('#list li');
+  function focusT(t){
+    if(mosaic)mosaic.classList.toggle('hov',t!==null);
+    tiles.forEach(function(x){x.classList.toggle('on',t!==null&&x.getAttribute('data-t')===String(t))});
+    items.forEach(function(x){x.classList.toggle('on',t!==null&&x.getAttribute('data-t')===String(t))});
+  }
+  items.concat(tiles).forEach(function(el){
+    el.addEventListener('mouseenter',function(){focusT(el.getAttribute('data-t'))});
+    el.addEventListener('mouseleave',function(){focusT(null)});
+  });
+  items.forEach(function(el){el.tabIndex=0;el.addEventListener('focus',function(){focusT(el.getAttribute('data-t'))});el.addEventListener('blur',function(){focusT(null)})});
+
+  /* ---------- copy email ---------- */
+  $('#mail').addEventListener('click',function(){
+    var txt=$('#addr').textContent, cp=$('#cp');
+    function done(m){cp.textContent=m;setTimeout(function(){cp.textContent='Copy'},1800)}
+    function fallback(){var r=document.createRange();r.selectNodeContents($('#addr'));var s=getSelection();s.removeAllRanges();s.addRange(r);done('Selected')}
+    try{navigator.clipboard.writeText(txt).then(function(){done('Copied')},fallback)}catch(e){fallback()}
+  });
+
+  /* ---------- dithered engineering art ---------- */
+  function bayer(n){
+    if(n===1)return [[0]];
+    var m=bayer(n/2),s=n/2,r=[],q=[[0,2],[3,1]];
+    for(var y=0;y<n;y++){r[y]=[];for(var x=0;x<n;x++){r[y][x]=4*m[y%s][x%s]+q[Math.floor(y/s)][Math.floor(x/s)]}}
+    return r;
+  }
+  var B=bayer(8), B2=8*8;
+  function hash(x,y){var t=Math.sin(x*127.1+y*311.7)*43758.5453;return t-Math.floor(t)}
+  function gray(v){v=Math.max(0,Math.min(255,Math.round(v)));return 'rgb('+v+','+v+','+v+')'}
+  function bg(c,W,H,v){
+    c.fillStyle='#000';c.fillRect(0,0,W,H);
+    var g=c.createRadialGradient(W/2,H/2,0,W/2,H/2,Math.max(W,H)*.7);
+    g.addColorStop(0,gray(v));g.addColorStop(1,gray(5));
+    c.fillStyle=g;c.fillRect(0,0,W,H);
+  }
+  var JET=[[.05,-.7],[.085,-.4],[.12,-.18],[.5,.12],[.9,.5],[.9,.62],[.2,.42],[.16,.62],[.34,.84],[.34,.93],[.12,.86],[.07,1]];
+  function gearPath(c,r1,r2,n){
+    var da=Math.PI*2/n;c.beginPath();
+    for(var i=0;i<n;i++){
+      var a=i*da;
+      c.lineTo(Math.cos(a)*r1,Math.sin(a)*r1);
+      c.lineTo(Math.cos(a+da*.18)*r2,Math.sin(a+da*.18)*r2);
+      c.lineTo(Math.cos(a+da*.42)*r2,Math.sin(a+da*.42)*r2);
+      c.lineTo(Math.cos(a+da*.6)*r1,Math.sin(a+da*.6)*r1);
+    }
+    c.closePath();
+  }
+  function oneGear(c,r,n,holes){
+    gearPath(c,r*.84,r,n);
+    var g=c.createRadialGradient(-r*.3,-r*.3,r*.1,0,0,r);
+    g.addColorStop(0,gray(235));g.addColorStop(1,gray(70));
+    c.fillStyle=g;c.fill();c.lineWidth=.012;c.strokeStyle='rgba(0,0,0,.6)';c.stroke();
+    for(var j=0;j<holes;j++){var a=j/holes*Math.PI*2;c.beginPath();c.arc(Math.cos(a)*r*.52,Math.sin(a)*r*.52,r*.13,0,Math.PI*2);c.fillStyle=gray(8);c.fill()}
+    c.beginPath();c.arc(0,0,r*.17,0,Math.PI*2);c.fillStyle=gray(8);c.fill();
+    c.lineWidth=.02;c.strokeStyle=gray(200);c.stroke();
+  }
+  var SC={
+    jet:function(c,W,H,o){
+      var s=Math.min(W,H)/2;bg(c,W,H,44);
+      c.save();c.translate(W/2+(o.x||0)*s,H/2+(o.y||0)*s);c.rotate(o.rot||0);var k=(o.sc||.9)*s;c.scale(k,k);
+      function path(){c.beginPath();c.moveTo(0,-1);var i;for(i=0;i<JET.length;i++)c.lineTo(JET[i][0],JET[i][1]);for(i=JET.length-1;i>=0;i--)c.lineTo(-JET[i][0],JET[i][1]);c.closePath()}
+      c.save();c.translate(.1,.14);path();c.fillStyle='rgba(0,0,0,.8)';c.fill();c.restore();
+      var g=c.createLinearGradient(-.9,-1,.9,1);g.addColorStop(0,gray(238));g.addColorStop(.5,gray(140));g.addColorStop(1,gray(50));
+      path();c.fillStyle=g;c.fill();
+      c.strokeStyle='rgba(0,0,0,.55)';c.lineWidth=.012;
+      c.beginPath();c.moveTo(0,-.88);c.lineTo(0,.9);c.moveTo(.1,-.2);c.lineTo(.62,.3);c.moveTo(-.1,-.2);c.lineTo(-.62,.3);c.moveTo(.2,.5);c.lineTo(.5,.55);c.moveTo(-.2,.5);c.lineTo(-.5,.55);c.stroke();
+      c.beginPath();c.ellipse(0,-.4,.05,.13,0,0,Math.PI*2);c.fillStyle=gray(22);c.fill();
+      c.beginPath();c.ellipse(.07,.92,.035,.06,0,0,Math.PI*2);c.ellipse(-.07,.92,.035,.06,0,0,Math.PI*2);c.fillStyle=gray(15);c.fill();
+      c.restore();
+    },
+    turbine:function(c,W,H,o){
+      var s=Math.min(W,H)/2;bg(c,W,H,36);
+      c.save();c.translate(W/2+(o.x||0)*s,H/2+(o.y||0)*s);var k=(o.sc||.95)*s;c.scale(k,k);c.rotate(o.rot||0);
+      var N=o.n||26,i;
+      for(i=0;i<N;i++){
+        var a=i/N*Math.PI*2;c.save();c.rotate(a);
+        var v=90+120*(.5+.5*Math.cos(a-1.2));
+        c.beginPath();c.moveTo(.16,0);c.quadraticCurveTo(.62,-.34,.98,-.12);c.quadraticCurveTo(.64,0,.16,.12);c.closePath();
+        c.fillStyle=gray(v);c.fill();c.strokeStyle='rgba(0,0,0,.6)';c.lineWidth=.008;c.stroke();c.restore();
+      }
+      c.beginPath();c.arc(0,0,1,0,Math.PI*2);c.lineWidth=.05;c.strokeStyle=gray(210);c.stroke();
+      c.beginPath();c.arc(0,0,.17,0,Math.PI*2);c.fillStyle=gray(225);c.fill();
+      c.beginPath();c.arc(0,0,.08,0,Math.PI*2);c.fillStyle=gray(18);c.fill();
+      c.restore();
+    },
+    gear:function(c,W,H,o){
+      var s=Math.min(W,H)/2;bg(c,W,H,32);
+      c.save();c.translate(W/2+(o.x||0)*s,H/2+(o.y||0)*s);var k=(o.sc||.9)*s;c.scale(k,k);
+      c.save();c.rotate(o.rot||0);oneGear(c,.8,20,6);c.restore();
+      c.save();c.translate(1.12,.86);c.rotate(.14);oneGear(c,.5,12,5);c.restore();
+      c.restore();
+    },
+    airfoil:function(c,W,H,o){
+      bg(c,W,H,30);
+      var k=Math.min(W/2.5,H*.95);
+      c.save();c.translate(W/2,H/2);c.scale(k,k);c.rotate(o.rot||-.16);
+      var j,x,y;
+      c.lineWidth=.011;c.strokeStyle='rgba(205,205,205,.6)';
+      for(j=-14;j<=14;j++){
+        var y0=j*.075;c.beginPath();
+        for(x=-2.6;x<=2.6;x+=.05){
+          var d=Math.exp(-x*x*.9-y0*y0*9);
+          y=y0-(y0>=0?1:-1)*.16*d;
+          if(x===-2.6)c.moveTo(x,y);else c.lineTo(x,y);
+        }
+        c.stroke();
+      }
+      function yt(u){return 1.2*(.2969*Math.sqrt(u)-.126*u-.3516*u*u+.2843*u*u*u-.1015*u*u*u*u)}
+      c.beginPath();
+      for(x=-1;x<=1.0001;x+=.02){var u=(x+1)/2;if(x===-1)c.moveTo(x,-yt(u));else c.lineTo(x,-yt(u))}
+      for(x=1;x>=-1.0001;x-=.02){var u2=(x+1)/2;c.lineTo(x,yt(u2))}
+      c.closePath();
+      var g=c.createLinearGradient(-1,-.2,1,.2);g.addColorStop(0,gray(245));g.addColorStop(1,gray(90));
+      c.fillStyle=g;c.fill();c.lineWidth=.012;c.strokeStyle=gray(0);c.stroke();
+      c.restore();
+    }
+  };
+  function render(cv){
+    var name=cv.getAttribute('data-scene'), fn=SC[name]; if(!fn)return;
+    var o={};try{o=JSON.parse(cv.getAttribute('data-opts')||'{}')}catch(e){}
+    var dpr=Math.min(window.devicePixelRatio||1,2), w=cv.clientWidth, h=cv.clientHeight;
+    if(!w||!h)return;
+    var W=Math.round(w*dpr),H=Math.round(h*dpr);
+    if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
+    var cell=Math.max(3,Math.round(Math.sqrt(w*h)/(o.d||120))), cols=Math.ceil(w/cell), rows=Math.ceil(h/cell);
+    var off=document.createElement('canvas');off.width=cols;off.height=rows;
+    var oc=off.getContext('2d');fn(oc,cols,rows,o);
+    var data=oc.getImageData(0,0,cols,rows).data;
+    var ctx=cv.getContext('2d');ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);
+    if(o.ink){ctx.fillStyle='#111'}else{ctx.fillStyle='#000';ctx.fillRect(0,0,w,h);ctx.fillStyle='#fff'}
+    var size=cell*.8,off2=(cell-size)/2;
+    for(var j=0;j<rows;j++)for(var i=0;i<cols;i++){
+      var g=data[(j*cols+i)*4]/255+(hash(i,j)-.5)*.07-(o.ink?.12:0);
+      if(g>(B[j&7][i&7]+.5)/B2)ctx.fillRect(i*cell+off2,j*cell+off2,size,size);
+    }
+  }
+  var canvases=$$('canvas[data-scene]');
+  function renderAll(){canvases.forEach(render)}
+  var rt;function later(){clearTimeout(rt);rt=setTimeout(renderAll,120)}
+  if('ResizeObserver' in window){var ro=new ResizeObserver(later);canvases.forEach(function(c){ro.observe(c)})}
+  addEventListener('resize',later);
+  renderAll();
+})();
+</script>
+</body>
+</html>
